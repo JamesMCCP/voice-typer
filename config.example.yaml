@@ -1,0 +1,14 @@
+# voice-typer config — copy to config.yaml (gitignored) and fill in.
+# (run.py copies this to config.yaml automatically on first run if it's missing.)
+#
+# Gladia key: the GLADIA_API_KEY environment variable wins if set; otherwise the value
+# below is used. When you paste a fresh key into the bar's inline "key issue" field, the
+# new key is written straight back into config.yaml here.
+gladia_api_key: ""              # paste your Gladia key (or set $env:GLADIA_API_KEY)
+
+language: ""                     # "" = let Gladia auto-detect, or e.g. "en"
+transcription_mode: "live"       # live (stream while you talk; near-instant) | batch (record-then-send)
+output_mode: "auto_paste"        # auto_paste | clipboard_only
+bar_gap_px: 8                    # gap in pixels between the bar and the taskbar
+idle_opacity: 0.25               # 0.0..1.0 — pill opacity when idle (fades to full on hover/use)
+autostart: true                  # self-register a Startup shortcut on first run

@@ -1,0 +1,8 @@
+"""Put the tool root on sys.path so `app.*` imports resolve when running pytest."""
+
+import sys
+from pathlib import Path
+
+TOOL_ROOT = Path(__file__).resolve().parents[1]
+if str(TOOL_ROOT) not in sys.path:
+    sys.path.insert(0, str(TOOL_ROOT))
